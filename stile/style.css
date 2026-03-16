@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Font importati da google fonts */
+.updock-regular {
+    font-family: "Updock", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.lexend-regular {
+    font-family: "Lexend", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 326;
+    font-style: normal;
+}
+
+body {
+    font-family: "Lexend", sans-serif;
+    font-weight: 400;
+}
+
+.navbar {
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+
+.navbar-brand {
+    font-family: "Updock";
+    font-size: 32px;
+}
+
+/* ----------- 
+    Home 
+------------- */
+.hero {
+    height: 100vh;
+    /* layer nero trasparente sopra l'immagine */
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("../img/IMGhome.webp");
+
+    /*Copro tutto il background */
+    background-size: cover;
+    /*Immagine centrata */
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    /* centro orizzontale */
+    align-items: center;
+    /* centro verticale */
+
+    text-align: center;
+    padding: 0px;
+    margin: 0px;
+}
+
+.hero-text {
+    color: rgb(255, 255, 244);
+    font-size: 60px;
+}
+
+.hero-text h1 {
+    font-family: "Lexend", sans-serif;
+    font-weight: 400;
+    font-size: 64px;
+
+}
+
+.hero-text p {
+    font-size: 128px;
+    font-family: "Updock";
+
+}
+
+
+/* ----------- 
+    menu 
+------------- */
